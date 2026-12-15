@@ -1,10 +1,10 @@
 {
-  "version": "0.2.85",
-  "notes": "VIGIE, un jeu de survie et de roguelite, rejoint la boutique du Launcher : tu gardes un phare isolé et tu tiens jusqu’à l’aube.",
-  "pub_date": "2026-11-01T22:23:22Z",
+  "version": "0.2.86",
+  "notes": "Vellora, le prochain grand jeu Izacki, apparaît dans la boutique (encore réservé au développeur pour l’instant). Nouvelle signature des mises à jour : si le Launcher ne se met pas à jour tout seul, retélécharge-le une fois sur izackiferra.com.",
+  "pub_date": "2026-12-15T15:07:02Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU3dFTDFEeDIvTDBxS2VrN0VMRUZBQThrZ2wxYUxSZEI5OXZSemQ3Zmt2bjlvdVpMN3E2bVk5UktMTWZxQmlVdUtRdFczSC9wVnZacE9qRTdxa2RVWXMwdE0xV2xIRmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNTcxNzg1CWZpbGU6SXphY2tpIExhdW5jaGVyXzAuMi44NV94NjQtc2V0dXAuZXhlCkZwRVFXeDBNSDRZOWVteW1ubU01ZTlFR21LNmtlOTBUTWE1ZnpZams3SVdGSXBXTXMzTXVKUWlKdFZqUUxsUmlSdjF0OFg4VGlvK3dSWC9zTnNzeUJBPT0K",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYkpsQzBLRjZRTFUwY0FIKzY0L0RZMEphdm9pL0thWlJUV2UwWmRRbmpRNDM3VXpVbWhhRXlIbVhicnVpVEVGOXJnVHVzZFcyemtUelR4c3dWVHM2Tkd4MWM0M3g5U1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ3MjA0CWZpbGU6SXphY2tpIExhdW5jaGVyXzAuMi44Nl94NjQtc2V0dXAuZXhlClp1VXpKK055U3NXN25SYXh3eGl1cE5sTWM2QlZrdjBpZmIyQVN6cHd2UmZoSXVydU55eGg0NXE2Q09WWlRtVzRsL0JlVHNMcE5VZ0dsbVNSMFNxZ0NBPT0K",
       "url": "https://izackiferra.com/games/files/IzackiLauncher-Setup.exe"
     }
   }
