@@ -1,10 +1,10 @@
 {
-  "version": "0.2.86",
-  "notes": "Vellora, le prochain grand jeu Izacki, apparaît dans la boutique (encore réservé au développeur pour l’instant). Nouvelle signature des mises à jour : si le Launcher ne se met pas à jour tout seul, retélécharge-le une fois sur izackiferra.com.",
-  "pub_date": "2026-12-15T15:07:02Z",
+  "version": "0.2.87",
+  "notes": "Vellora a une toute nouvelle page : une description complète du jeu (le monde, Solmère, les régions, les boss, le combat, le Bien et le Mal, le multijoueur) et 10 nouvelles captures. Le jeu reste réservé au développeur pour l’instant.",
+  "pub_date": "2026-12-19T20:03:55Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYkpsQzBLRjZRTFUwY0FIKzY0L0RZMEphdm9pL0thWlJUV2UwWmRRbmpRNDM3VXpVbWhhRXlIbVhicnVpVEVGOXJnVHVzZFcyemtUelR4c3dWVHM2Tkd4MWM0M3g5U1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ3MjA0CWZpbGU6SXphY2tpIExhdW5jaGVyXzAuMi44Nl94NjQtc2V0dXAuZXhlClp1VXpKK055U3NXN25SYXh3eGl1cE5sTWM2QlZrdjBpZmIyQVN6cHd2UmZoSXVydU55eGg0NXE2Q09WWlRtVzRsL0JlVHNMcE5VZ0dsbVNSMFNxZ0NBPT0K",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYkpsQzBLRjZRTFlRb3drVXFWRXRwZUJQaC8zVUlIV0VkeFVZc3Y2akNGczJkNmxIbnR4UkNiYktXR3pVYk44ODVFRVNVbW1qS3dTYndudDgyTlYwa1g3MnNUa1JiRndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzEwMzE3CWZpbGU6SXphY2tpIExhdW5jaGVyXzAuMi44N194NjQtc2V0dXAuZXhlCkNZcUdIUUUwZWkzbEVlSkVVb0FiOVM4UlJGUnlNc056T1daSVUvSzJXWWd0R2hlSWtQK2lWWllYeTVUTGtUaEFxazFHYmt5bVJEK3B3RHFVTkcvM0FRPT0K",
       "url": "https://izackiferra.com/games/files/IzackiLauncher-Setup.exe"
     }
   }
