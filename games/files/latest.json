@@ -1,10 +1,10 @@
 {
-  "version": "0.2.87",
-  "notes": "Vellora a une toute nouvelle page : une description complète du jeu (le monde, Solmère, les régions, les boss, le combat, le Bien et le Mal, le multijoueur) et 10 nouvelles captures. Le jeu reste réservé au développeur pour l’instant.",
-  "pub_date": "2026-12-19T20:03:55Z",
+  "version": "0.2.88",
+  "notes": "Nouveau jeu : Last Signal, en BetaTest ! Survis aux vagues de zombies sur les toits, seul ou jusqu’à 4 en ligne, et affronte le Kraken en raid. La page du jeu a sa bande-annonce, 10 captures et une description complète.",
+  "pub_date": "2026-12-22T05:52:01Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYkpsQzBLRjZRTFlRb3drVXFWRXRwZUJQaC8zVUlIV0VkeFVZc3Y2akNGczJkNmxIbnR4UkNiYktXR3pVYk44ODVFRVNVbW1qS3dTYndudDgyTlYwa1g3MnNUa1JiRndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzEwMzE3CWZpbGU6SXphY2tpIExhdW5jaGVyXzAuMi44N194NjQtc2V0dXAuZXhlCkNZcUdIUUUwZWkzbEVlSkVVb0FiOVM4UlJGUnlNc056T1daSVUvSzJXWWd0R2hlSWtQK2lWWllYeTVUTGtUaEFxazFHYmt5bVJEK3B3RHFVTkcvM0FRPT0K",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYkpsQzBLRjZRTFQyTFMrcWJDVE5yb1Z3YnVWb2FlTlpRYiswY2M2SHBETVhFSXYrS1pnZVZhaFFvS1haeFNBeTdVQzVXSDQzaWNqQkRYTjRGd0ZuWmtrMVZySTBoRVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTE4NzA4CWZpbGU6SXphY2tpIExhdW5jaGVyXzAuMi44OF94NjQtc2V0dXAuZXhlCm1ka0dUZEZETWRvNGs5bGtKMWJMQnZiK2VsNVowTWovRlZMRkhoMHVMV01zSHJjdldzNllDM1BCYTdGNlF6KzBVaGp2azNPbEFvaVp1N2JGRmwyS0NRPT0K",
       "url": "https://izackiferra.com/games/files/IzackiLauncher-Setup.exe"
     }
   }
