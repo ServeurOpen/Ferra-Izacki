@@ -1,6 +1,17 @@
 {
   "last-signal": [
     {
+      "version": "0.2.0",
+      "date": "2026-12-22",
+      "title": "Du son, des émotes et des bancs",
+      "notes": [
+        "Le jeu a maintenant du son : armes, compétences, zombies, boss, menus, ambiances et 4 musiques. Tout se règle dans Pause ou dans Profil.",
+        "27 émotes avec geste et bulle de texte, visibles par les autres joueurs : touche B, puis 1 à 8 pour tes favorites.",
+        "Au camp, approche-toi d'un banc ou de la table et appuie sur E pour t'asseoir.",
+        "Camp mieux rangé : l'Instructeur et le Gardien des caisses sont bien visibles, et la ligne d'aide en bas de l'écran a disparu."
+      ]
+    },
+    {
       "version": "0.1.0",
       "date": "2026-12-22",
       "title": "Première version en BetaTest",
