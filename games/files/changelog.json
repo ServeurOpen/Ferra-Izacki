@@ -1,6 +1,15 @@
 {
   "last-signal": [
     {
+      "version": "0.3.1",
+      "date": "2026-12-22",
+      "title": "Réglage du son réparé",
+      "notes": [
+        "Les barres Effets, Musique et Ambiance se règlent à nouveau : clique dessus ou fais-les glisser.",
+        "Joue en ligne avec la 0.3.0."
+      ]
+    },
+    {
       "version": "0.3.0",
       "date": "2026-12-22",
       "title": "Deux nouveaux raids, 7 classes et des caisses",
