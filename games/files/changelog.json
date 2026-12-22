@@ -1,4 +1,17 @@
 {
+  "last-signal": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-22",
+      "title": "Première version en BetaTest",
+      "notes": [
+        "Last Signal arrive dans le Launcher : survie contre les zombies sur les toits, seul ou jusqu'à 4 en ligne.",
+        "10 classes avec leurs compétences et leur arbre de maîtrise, 9 armes et 27 familiers.",
+        "Un raid contre le Kraken, sur le pont d'un navire qui se brise.",
+        "C'est une BetaTest : des bugs sont possibles et il n'y a pas encore de son."
+      ]
+    }
+  ],
   "ferra": [
     {
       "version": "1.0.17",
