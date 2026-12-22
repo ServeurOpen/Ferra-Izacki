@@ -1,6 +1,21 @@
 {
   "last-signal": [
     {
+      "version": "0.3.0",
+      "date": "2026-12-22",
+      "title": "Deux nouveaux raids, 7 classes et des caisses",
+      "notes": [
+        "Deux nouveaux raids : ARGOS, l'œil du laboratoire, et le Cerf Noir de la forêt. Chacun a ses étapes, ses médailles et sa caisse.",
+        "Toutes les armes sont refaites, avec de nouvelles armes à acheter avec l'argent du jeu ou à trouver dans les caisses.",
+        "7 caisses avec leurs pourcentages affichés : armes, tenues, familiers et 7 nouvelles classes à gagner.",
+        "Les boosts de diamants et les réanimations gratuites se gagnent en jouant : ils ne s'achètent plus.",
+        "Menu Échap : son, qualité graphique, effets visuels et bouton pour quitter le jeu.",
+        "Bunker : chaque bunker posé rend le suivant plus cher. Reste appuyé sur A à l'intérieur pour le retirer. On ne peut plus écraser celui d'un coéquipier.",
+        "Les ennemis ne restent plus coincés derrière les décors.",
+        "Les dessins des nouveautés sont provisoires. Toute l'équipe doit avoir la 0.3.0 pour jouer ensemble."
+      ]
+    },
+    {
       "version": "0.2.0",
       "date": "2026-12-22",
       "title": "Du son, des émotes et des bancs",
