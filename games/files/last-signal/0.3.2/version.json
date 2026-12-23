@@ -1,0 +1,24 @@
+{
+  "version": "0.3.2",
+  "date": "2026-12-23",
+  "archive": {
+    "size": 57828649,
+    "sha256": "b3257e8458aee632bb0b911f7a3bb2232be7ac10bebadf58cd006e606d932050"
+  },
+  "parts": [
+    {
+      "name": "LastSignal.zip.001",
+      "size": 47185920,
+      "sha256": "cb77fc763b93e8d7845da15fdcfa29375d15c6896eac7697205eb962dcb10da8"
+    },
+    {
+      "name": "LastSignal.zip.002",
+      "size": 10642729,
+      "sha256": "7b887ff2368bbfb34ff5843ffcb7c3a59dbfdc824ca87bce95fd157b8346250f"
+    }
+  ],
+  "integrity": {
+    "file": "LastSignal_Data/Managed/Assembly-CSharp.dll",
+    "sha256": "5687cb4d00c0f5e9f943e209b80286fef4d7b4e96f87de657a7fa2cf8af7836f"
+  }
+}

@@ -1,6 +1,23 @@
 {
   "last-signal": [
     {
+      "version": "0.3.2",
+      "date": "2026-12-23",
+      "title": "Jouer à plusieurs sans se perdre",
+      "notes": [
+        "Coupure ou retour sous Windows : la partie continue, et le joueur revenu retrouve son équipe. Si l'hôte part, un coéquipier prend le relais sans perte.",
+        "Après un départ, une page propose de reprendre la partie pendant 5 minutes. Les gains sont gardés à chaque vague.",
+        "Fin de partie : votez pour rejouer ensemble. Au camp, l'équipe attend d'être complète, et le créateur peut lancer avant.",
+        "Diamants partagés selon les dégâts de chacun. Argent et expérience en entier pour tous ceux qui ont touché le zombie.",
+        "Survie : seul un Soigneur peut relever un coéquipier. Sinon, retour après 1, 2, puis 3 vagues.",
+        "Jusqu'à 150 objets posés par joueur, sans délai entre les barrières et les mines. Les tourelles visent vraiment et ne se détruisent plus toutes seules.",
+        "Les zombies arrivent petit à petit, et leur nombre augmente avec celui des joueurs. Gains d'argent et d'expérience revus.",
+        "L'ultime se charge avec le temps. Les soins du Soigneur rapportent quelques diamants.",
+        "Contour de couleur autour des joueurs, alertes plus lisibles, barres de vie visibles seulement après un coup, sons réduits à l'essentiel.",
+        "Toute l'équipe doit avoir la 0.3.2 pour jouer ensemble."
+      ]
+    },
+    {
       "version": "0.3.1",
       "date": "2026-12-22",
       "title": "Réglage du son réparé",
