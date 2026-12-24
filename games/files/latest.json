@@ -1,10 +1,10 @@
 {
-  "version": "0.2.88",
-  "notes": "Nouveau jeu : Last Signal, en BetaTest ! Survis aux vagues de zombies sur les toits, seul ou jusqu’à 4 en ligne, et affronte le Kraken en raid. La page du jeu a sa bande-annonce, 10 captures et une description complète.",
-  "pub_date": "2026-12-22T05:52:01Z",
+  "version": "0.2.89",
+  "notes": "Mises à jour des jeux : le bouton « Jouer » apparaît dès la première mise à jour, plus besoin de cliquer deux fois. La page de Last Signal est à jour : 17 classes, 49 armes, 29 familiers et 3 raids.",
+  "pub_date": "2026-12-24T00:45:48Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYkpsQzBLRjZRTFQyTFMrcWJDVE5yb1Z3YnVWb2FlTlpRYiswY2M2SHBETVhFSXYrS1pnZVZhaFFvS1haeFNBeTdVQzVXSDQzaWNqQkRYTjRGd0ZuWmtrMVZySTBoRVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTE4NzA4CWZpbGU6SXphY2tpIExhdW5jaGVyXzAuMi44OF94NjQtc2V0dXAuZXhlCm1ka0dUZEZETWRvNGs5bGtKMWJMQnZiK2VsNVowTWovRlZMRkhoMHVMV01zSHJjdldzNllDM1BCYTdGNlF6KzBVaGp2azNPbEFvaVp1N2JGRmwyS0NRPT0K",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYkpsQzBLRjZRTFZFVmpHdHoybUU4VEtSZ2tuN085Y2U2WDBRd1NGcmlZd0FaaDBWTTE2dHJwc0s0K01hNU1GN1hXbzZidFRnTnB5NnNxM1hxTVUwT3NOZS9tcmwvQ0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDczMDY5CWZpbGU6SXphY2tpIExhdW5jaGVyXzAuMi44OV94NjQtc2V0dXAuZXhlCjgwZy9uejh2QWF3SUFRdHhNYzZDd1dVbVlmWUdmS1RqcnBSWHV3SStpOXJQZUsycXpJNU41UUszdUM4RjlhM0oxbGNybi9VRURVMW5jeldaSi9iT0R3PT0K",
       "url": "https://izackiferra.com/games/files/IzackiLauncher-Setup.exe"
     }
   }
