@@ -1,6 +1,22 @@
 {
   "last-signal": [
     {
+      "version": "0.3.3",
+      "date": "2026-12-24",
+      "title": "Des cartes plus claires et des vagues plus dures",
+      "notes": [
+        "Toutes les cartes sont refaites en cases entières : on voit tout de suite où passer, et plus rien ne se pose dans le vide.",
+        "Un objet se place toujours sur ta case. Un cadre vert ou rouge la montre, avec la raison en cas de refus.",
+        "Le prix des tourelles et des murs monte avec le nombre que tu as posé, et redescend quand l'un d'eux est détruit.",
+        "Après la vague 10, la vie des zombies augmente de plus en plus vite.",
+        "À la mort d'un boss, une onde de choc de la balise élimine tous les zombies. Les boss ne restent plus coincés sur les ponts.",
+        "Caisses : bouton « Tout ouvrir ». Celles des raids se gagnent seulement en raid.",
+        "Le menu Échap ne met plus la partie en pause, même en solo.",
+        "Les tourelles ont de nouveau un son de tir, et les bonus au sol disparaissent après 20 secondes.",
+        "Toute l'équipe doit avoir la 0.3.3 pour jouer ensemble."
+      ]
+    },
+    {
       "version": "0.3.2",
       "date": "2026-12-23",
       "title": "Jouer à plusieurs sans se perdre",
